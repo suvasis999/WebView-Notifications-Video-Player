@@ -48,3 +48,11 @@ Join our community of developers creating universal apps.
 
 - [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
 - [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+
+Choices and implementation
+
+In this application i am using React Native Paper for creating the smooth Ui Components , and also i am using some custom component like header and bottom bar so that if we need to added some more screens we can easily integrate this.
+
+And also for testing the notification i have created one more screen but it is not inside the assignment document i just created one page for showing the local notification when user clicking on it . 
+
+And also i have used the Router based navigation in the app , but we can user the react navigation library also.
